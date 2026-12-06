@@ -159,3 +159,6 @@ footer{width:100%;margin:0;padding:32px clamp(24px,6vw,110px);border-top:1px sol
 }
 @media(max-width:420px){.header-contacts{justify-content:space-between;gap:10px}.header-contacts .email,.social{font-size:10px}.section-nav a{font-size:10px;letter-spacing:.1em}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Emphasize the main clause in the TL;DR line. */
+.at-a-glance p{font-weight:400}.at-a-glance p strong{font-weight:600}
