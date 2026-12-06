@@ -162,3 +162,6 @@ footer{width:100%;margin:0;padding:32px clamp(24px,6vw,110px);border-top:1px sol
 
 /* Emphasize the main clause in the TL;DR line. */
 .at-a-glance p{font-weight:400}.at-a-glance p strong{font-weight:600}
+
+/* Header label and contact grouping. */
+.masthead{justify-content:space-between}.header-tagline{margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--wine)}.contact-label{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
