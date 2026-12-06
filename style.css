@@ -91,3 +91,71 @@
 .section-title h2,#entrepreneurial .section-title h2{font-size:30px;overflow-wrap:normal}
 .entrepreneurial-word{white-space:nowrap;overflow-wrap:normal}
 @media(min-width:541px) and (max-width:800px){.section-title h2,#entrepreneurial .section-title h2{font-size:27px}}
+
+
+/* Full-width editorial redesign. */
+:root{--cream:#fff;--wine:#520f20;--ink:#231e20;--muted:#686165;--line:#d8d4d5;--serif:'Bodoni Moda','Libre Caslon Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;color-scheme:light}
+body{background:#fff;color:var(--ink)}
+.wrap{width:100%;max-width:none;margin:0;padding-inline:clamp(20px,4vw,72px)}
+.masthead{width:100%;margin:0;padding:16px clamp(20px,4vw,72px);justify-content:flex-end;background:#fff}
+.header-contacts{gap:clamp(16px,3vw,44px)}
+.header-contacts .email,.social{font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.hero{width:100%;margin:0;padding:clamp(48px,8vw,116px) 20px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center}
+.hero .eyebrow{color:var(--wine);font-size:12px;margin:0}
+.hero h1{font-family:var(--serif);font-size:clamp(70px,15vw,210px);font-weight:400;line-height:.95;letter-spacing:-.055em;color:var(--ink);margin:0}
+.hero figure{width:clamp(110px,15vw,190px);margin:24px auto 0;flex:none}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:1205/1722;object-fit:cover;border-radius:50%;filter:none}
+.at-a-glance{width:100%;margin:0;padding:clamp(28px,4vw,56px) clamp(24px,8vw,160px);border-bottom:1px solid var(--line);text-align:center}
+.at-a-glance p{max-width:1400px;margin:0 auto;font-family:var(--serif);font-size:clamp(24px,3.2vw,44px);font-weight:600;line-height:1.28}
+.at-a-glance p strong{font-weight:500}
+.section-nav{width:100%;margin:0;padding:0 clamp(16px,3vw,48px);display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;gap:0;border:0;border-bottom:1px solid var(--line)}
+.section-nav a{display:inline-flex;align-items:center;gap:10px;padding:20px clamp(10px,2.4vw,36px);border-right:1px solid var(--line);font-size:clamp(11px,1.45vw,18px);font-weight:500;letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.section-nav a:last-child{border-right:0}
+.section-nav a:hover{text-decoration:underline;text-decoration-color:var(--wine);text-underline-offset:8px}
+.section-nav span{margin:0;color:var(--wine);font-size:10px}
+.section{width:100%;margin:0;padding:clamp(52px,8vw,108px) clamp(24px,6vw,110px);display:flex;flex-direction:column;gap:28px;border-bottom:1px solid var(--line)}
+.section-title,.section-content{width:100%;min-width:0}
+.section-title h2,#entrepreneurial .section-title h2{font-family:var(--serif);font-size:clamp(42px,7vw,88px);font-weight:400;line-height:1.06;letter-spacing:-.035em;color:var(--wine);margin:0}
+.section-title .eyebrow{color:var(--wine);margin-bottom:12px}
+.section-content{max-width:1500px}
+h3{color:var(--ink)}
+#corporate .section-content>h3.wealth-heading{font-size:clamp(28px,4vw,42px)}
+#corporate .section-content>.family-office-heading{font-size:clamp(20px,2.5vw,28px)}
+.bio,.school{font-size:16px}
+.career-bullets{padding-left:24px}
+.career-bullets li+li{margin-top:12px}
+.credentials{display:flex;flex-direction:column;gap:20px}
+.credentials .recognition{width:100%;margin:0}
+.consulting-block{width:100%;padding-top:18px;border-top:1px solid var(--line)}
+.burgundy{background:var(--wine);color:#fff}
+.burgundy .section-title h2,.burgundy .section-title .eyebrow,.burgundy .section-content h3{color:#fff}
+.burgundy .section-content>.eyebrow{color:#f2dce1}
+.burgundy .section-summary{max-width:1100px;color:#fff;font-size:clamp(16px,2vw,22px);font-style:normal}
+.burgundy .instagram-link{border-color:#fff}
+.event-gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.education-band,.passions-band{background:#fff;color:var(--ink)}
+.education-band .section-title h2,.passions-band .section-title h2{color:var(--wine)}
+.school{padding-bottom:44px;margin-bottom:44px}
+.school-heading h3{color:var(--ink)}
+.school .study-focus{max-width:1050px;font-size:16px}
+.ivey-gallery{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.passion-items{display:flex;flex-direction:column;gap:0}
+.passion-items article{padding:20px 0;border-bottom:1px solid var(--line)}
+.passion-items h3{font-size:clamp(24px,3.5vw,38px);color:var(--ink);margin:0}
+.passion-items p{margin:6px 0 0}
+footer{width:100%;margin:0;padding:32px clamp(24px,6vw,110px);border-top:1px solid var(--line)}
+.skip{background:#fff}
+@media(max-width:700px){
+ .masthead{padding-inline:20px}
+ .hero{padding:52px 20px 24px}
+ .hero h1{font-size:clamp(58px,16vw,100px)}
+ .hero figure{width:clamp(90px,24vw,130px)}
+ .at-a-glance{padding-inline:24px}
+ .section-nav{justify-content:flex-start}
+ .section-nav a{padding:14px 12px;border-right:0}
+ .section{padding-inline:24px}
+ .event-gallery,.ivey-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+ footer{padding-inline:24px}
+}
+@media(max-width:420px){.header-contacts{justify-content:space-between;gap:10px}.header-contacts .email,.social{font-size:10px}.section-nav a{font-size:10px;letter-spacing:.1em}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
