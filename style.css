@@ -165,3 +165,10 @@ footer{width:100%;margin:0;padding:32px clamp(24px,6vw,110px);border-top:1px sol
 
 /* Header label and contact grouping. */
 .masthead{justify-content:space-between}.header-tagline{margin:0;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--wine)}.contact-label{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+
+
+/* Put the portrait beside the TL;DR. */
+.at-a-glance{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,260px);align-items:center;gap:clamp(28px,6vw,88px);text-align:left}
+.at-a-glance p{grid-column:1;grid-row:1;max-width:none;margin:0;text-align:left}
+.tldr-portrait{grid-column:2;grid-row:1;display:block;width:100%;height:clamp(240px,32vw,390px);object-fit:cover;object-position:center top;border-radius:50% 50% 0 0}
+@media(max-width:700px){.at-a-glance{grid-template-columns:1fr;gap:24px;text-align:center}.at-a-glance p{grid-column:1;grid-row:2;text-align:center}.tldr-portrait{grid-column:1;grid-row:1;width:clamp(150px,45vw,220px);height:clamp(225px,67vw,330px);margin:0 auto}}
