@@ -133,3 +133,5 @@ header>span,footer em { font:italic 1.05rem Baskervville,Georgia,serif; }
 @media(max-width:700px) { #next,section,aside { scroll-margin-top:10rem; } }
 
 .school .eyebrow { font-size:.875rem; line-height:1.4; }
+
+#next p { max-width:none; }
