@@ -78,7 +78,6 @@ nav a:hover,nav a:focus-visible { background:var(--wine); color:white; }
 .hero p,#corporate>p { margin-inline:auto; }
 .timeline { max-width:none; }
 .timeline span { text-align:right; }
-.timeline em { display:block; font-size:.85rem; font-style:normal; color:#655957; }
 #corporate .pair small { margin-top:2rem; }
 #projects .pair { grid-template-columns:1fr; gap:.75rem; }
 #projects .pair>div { padding:1.2rem 0; border-top:1px solid #c7959f; }
@@ -135,3 +134,18 @@ header>span,footer em { font:italic 1.05rem Baskervville,Georgia,serif; }
 .school .eyebrow { font-size:.875rem; line-height:1.4; }
 
 #next p { max-width:none; }
+
+.rising-gen p { font-size:.95rem; max-width:66ch; }
+.timeline span { font-size:.9rem; color:#655957; }
+.stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
+#projects { background:var(--wine); color:var(--paper); padding-inline:clamp(1rem,3vw,2.75rem); }
+#projects a { color:inherit; }
+header a { padding-inline:.45rem; text-decoration:underline; }
+header a:hover,header a:focus-visible { background:var(--wine); color:white; }
+@media(max-width:700px) {
+ header { gap:.5rem; }
+ header>span,header a { font-size:.9rem; }
+ header a { margin-left:0; }
+ nav { gap:.2rem .4rem; }
+ nav a { font-size:.875rem; line-height:1.25; }
+}
