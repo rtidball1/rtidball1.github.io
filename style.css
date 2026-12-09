@@ -38,7 +38,7 @@ ul { padding-left:1.2rem; }
 body { font-family:Inter,Arial,sans-serif; }
 h1,h2,h3,.stats dt,#passions li { font-family:Baskervville,Georgia,serif; }
 .hero p { max-width:48ch; font-size:clamp(1rem,1.4vw,1.2rem); }
-header a,nav a { display:inline-flex; align-items:center; min-height:44px; text-decoration:none; }
+header a,.contacts a,nav a { display:inline-flex; align-items:center; min-height:44px; text-decoration:none; }
 nav a[data-active],nav a:hover { box-shadow:inset 0 -2px var(--wine); }
 #corporate>.pair,.schools { grid-template-columns:1fr; }
 .timeline { max-width:48rem; }
@@ -140,12 +140,18 @@ header>span,footer em { font:italic 1.05rem Baskervville,Georgia,serif; }
 .stats { grid-template-columns:repeat(2,minmax(0,1fr)); }
 #projects { background:var(--wine); color:var(--paper); padding-inline:clamp(1rem,3vw,2.75rem); }
 #projects a { color:inherit; }
-header a { padding-inline:.45rem; text-decoration:underline; }
-header a:hover,header a:focus-visible { background:var(--wine); color:white; }
+header a,.contacts a { padding-inline:.45rem; text-decoration:underline; }
+header a:hover,header a:focus-visible,.contacts a:hover,.contacts a:focus-visible { background:var(--wine); color:white; }
 @media(max-width:700px) {
  header { gap:.5rem; }
- header>span,header a { font-size:.9rem; }
+ header>span,header a,.contacts a { font-size:.9rem; }
  header a { margin-left:0; }
  nav { gap:.2rem .4rem; }
  nav a { font-size:.875rem; line-height:1.25; }
 }
+
+.award-credit,.expected-date,.school-involvement { font-size:.9rem; }
+.expected-date { display:block; }
+.project-tools { font-size:.95rem; }
+.school-logo { width:92px; height:54px; }
+#passions li { color:var(--wine); font-weight:700; font-style:normal; }
